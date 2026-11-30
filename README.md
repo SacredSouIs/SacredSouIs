@@ -3,7 +3,7 @@
 <img src="https://loheeeeeen.carrd.co/assets/images/image01.png?v=ddf246de" width="700">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=26&duration=5000&pause=2000&color=D6C4A0&center=true&vCenter=true&width=700&lines=There+are+so+many+people+in+life+who+want+to+be+good+at+everything.;And+that's+just+not+realistic.;Because+you+end+up+being+average." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=26&duration=5000&pause=2000&color=D6C4A0&center=true&vCenter=true&width=700&lines=There+are+people+in+life+who+want+to+be+good+at+everything.;And+that's+just+not+realistic.;Because+you+end+up+being+average." alt="Typing SVG" />
 </p>
 
 <p align="center">
