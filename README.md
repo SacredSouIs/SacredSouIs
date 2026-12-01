@@ -6,10 +6,3 @@
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=17&duration=5000&pause=2000&color=03BFB5&center=true&vCenter=true&width=700&lines=There+are+people+in+life+who+want+to+be+good+at+everything.;And+that's+just+not+realistic.;Because+you+end+up+being+average." alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <a href="https://kazucred.straw.page">straw</a>
-  ♡
-  <a href="https://sacredsouls.atabook.org">ata</a>
-  ♡
-  <a href="https://pronouns.cc/@sacredsouls">prns</a>
-</p>
